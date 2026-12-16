@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224302-6525-ErdosSelfridgeLeastPrimeRootsAreBounded",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dd95515c54ec1d5f0338e89d13e5e980f456fb6d77182d6137121011ea7ccafe",
+      "source": {
+        "revision": "fa40b0dda1288cb9db1cac98a0d55b9f08cb37b5",
+        "path": "README.md",
+        "sha256": "6de5155f9282d02d4ad6ea8d4667344660a4d3ea7b043fe5d66fc091fb303e84",
+        "authors": [
+          "John L. Selfridge"
+        ],
+        "locator": "Paul Erdős, Problems in number theory and combinatorics (1977). Printed p. 53, the paragraph beginning “Denote by” the least prime of the class, at “Selfridge thought it quite likely that it is bounded”.",
+        "prior_credit": "Erdős records John L. Selfridge’s boundedness prediction in the 1977 proceedings. They jointly introduced the classification."
+      },
+      "reading": {
+        "en": {
+          "statement": "Selfridge thought it quite likely that $p_r^{1/r}$ is bounded. Does there exist a real constant $M$ such that $p_r^{1/r}le M$ for every $rge 1$?",
+          "title": "Selfridge’s boundedness prediction for the roots of the least primes in the plus classes",
+          "value": "The target identifies each minimum by membership and minimality and specifies one uniform upper bound for all class indices."
+        },
+        "zh": {
+          "statement": "塞尔弗里奇认为 $p_r^{1/r}$ 很可能有界。是否存在实常数 $M$，使得对每个 $rge 1$ 都有 $p_r^{1/r}le M$？",
+          "title": "塞尔弗里奇关于加一分级中各级最小素数按级别取方根后有界的预测",
+          "value": "形式化目标用成员资格和最小性确定各级最小素数，并明确要求对所有级别使用同一个上界。"
+        }
+      }
+    }
+  }
 }
